@@ -1,0 +1,80 @@
+.container{
+    flex-direction: column;
+}
+
+body{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 60%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+    padding: 0 50px;
+}
+
+.controls{
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px 0;
+}
+
+.ctrl-btn{
+    background: transparent;
+    color: #fff;
+    border: none;
+    outline: 0;
+
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.fa-play{
+    color: skyblue;
+}
+
+.fa-stop{
+    color:pink;
+}
+
+.progress{
+    width: 70%;
+    height: 5px;
+    background-color: #fff;
+
+    border-radius: 5px;
+    margin: 7px;
+
+    cursor: pointer;
+}
+
+.progress .progress-bar{
+    width: 0;
+    height: inherit;
+    background-color:skyblue;
+    border-radius: 5px;
+}
+
+.vol-progress{
+    margin: 0 3px;
+}
+
+
+.displayTime{
+    margin: 0 5px;
+}
+
